@@ -1,6 +1,6 @@
 {
   "name": "thirstyai",
-  "version": "0.1.0",
+  "version": "0.3.0",
   "description": "Estimates the water, electricity, and CO2 footprint of an AI request as a range, with a source and confidence rating for every result.",
   "type": "module",
   "license": "MIT",

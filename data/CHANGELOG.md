@@ -1,6 +1,6 @@
 # Fact File Changelog
 
-## Unreleased
+## v0.3.0 - 2026-12-02
 
 - Confidence split into `dataConfidence` and `methodConfidence`,
   derived from the facts used and their rating.
