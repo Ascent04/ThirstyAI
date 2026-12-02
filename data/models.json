@@ -1,6 +1,6 @@
 {
   "schema_version": "0.2",
-  "generated": "2026-09-14",
+  "generated": "2026-12-02",
   "generated_by": "ThirstyAI: bekannte Modellgrößen (Parameterzahl) für die Klassifikation",
   "sources": {
     "M1": {
@@ -72,8 +72,8 @@
       "locator": "Model Card, Größenangabe im Modellnamen/Architekturtabelle",
       "quote": "8B",
       "second_source": "-",
-      "note": "Gleiche Quelle wie llama31-train-gpuh/llama31-train-co2 in data/facts.json (S12); hier nur die Parameterzahl für die Klassifikation, nicht Energie/CO2. Aliase gemäß Meta Llama Modellübersicht (M4).",
-      "aliases": ["meta-llama/Llama-3.1-8B-Instruct", "llama-3.1-8b-instruct"]
+      "note": "Gleiche Quelle wie llama31-train-gpuh/llama31-train-co2 in data/facts.json (S12); hier nur die Parameterzahl für die Klassifikation, nicht Energie/CO2. Aliase gemäß Meta Llama Modellübersicht (M4). Zusätzlich der frühere Hugging-Face-Name mit Präfix Meta-, den Hugging Face auf den aktuellen Namen weiterleitet (im Browser geprüft von Mathias Jung am 02.12.2026).",
+      "aliases": ["meta-llama/Llama-3.1-8B-Instruct", "llama-3.1-8b-instruct", "meta-llama/Meta-Llama-3.1-8B-Instruct"]
     },
     {
       "id": "params-llama-3-1-70b",
@@ -94,8 +94,8 @@
       "locator": "Model Card, Größenangabe im Modellnamen/Architekturtabelle",
       "quote": "70B",
       "second_source": "-",
-      "note": "Gleiche Quelle wie llama31-train-gpuh/llama31-train-co2 in data/facts.json (S12); hier nur die Parameterzahl für die Klassifikation, nicht Energie/CO2. Aliase gemäß Meta Llama Modellübersicht (M4).",
-      "aliases": ["meta-llama/Llama-3.1-70B-Instruct", "llama-3.1-70b-instruct"]
+      "note": "Gleiche Quelle wie llama31-train-gpuh/llama31-train-co2 in data/facts.json (S12); hier nur die Parameterzahl für die Klassifikation, nicht Energie/CO2. Aliase gemäß Meta Llama Modellübersicht (M4). Zusätzlich der frühere Hugging-Face-Name mit Präfix Meta-, den Hugging Face auf den aktuellen Namen weiterleitet (im Browser geprüft von Mathias Jung am 02.12.2026).",
+      "aliases": ["meta-llama/Llama-3.1-70B-Instruct", "llama-3.1-70b-instruct", "meta-llama/Meta-Llama-3.1-70B-Instruct"]
     },
     {
       "id": "params-llama-3-1-405b",
@@ -116,8 +116,8 @@
       "locator": "Model Card, Größenangabe im Modellnamen/Architekturtabelle",
       "quote": "405B",
       "second_source": "-",
-      "note": "Gleiche Quelle wie llama31-train-gpuh/llama31-train-co2 in data/facts.json (S12); hier nur die Parameterzahl für die Klassifikation, nicht Energie/CO2. Aliase gemäß Meta Llama Modellübersicht (M4).",
-      "aliases": ["meta-llama/Llama-3.1-405B-Instruct", "llama-3.1-405b-instruct"]
+      "note": "Gleiche Quelle wie llama31-train-gpuh/llama31-train-co2 in data/facts.json (S12); hier nur die Parameterzahl für die Klassifikation, nicht Energie/CO2. Aliase gemäß Meta Llama Modellübersicht (M4). Zusätzlich der frühere Hugging-Face-Name mit Präfix Meta-, den Hugging Face auf den aktuellen Namen weiterleitet (im Browser geprüft von Mathias Jung am 02.12.2026).",
+      "aliases": ["meta-llama/Llama-3.1-405B-Instruct", "llama-3.1-405b-instruct", "meta-llama/Meta-Llama-3.1-405B-Instruct"]
     },
     {
       "id": "params-mistral-large-2",

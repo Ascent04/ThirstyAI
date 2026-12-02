@@ -18,6 +18,11 @@
   `assumptions.json`: it is rated ANNAHME, and the rule is file
   follows rating. Entry unchanged field for field; `models.json`
   now holds measured parameter counts only.
+- Old Hugging Face names `meta-llama/Meta-Llama-3.1-{8B,70B,405B}-Instruct`
+  added as aliases to the three `params-llama-3-1-*` facts (Hugging
+  Face redirects them to the current names). The Llama cases of the
+  EcoLogits cross-check are now classified via the fact instead of
+  the name heuristic; no result value changes.
 
 **Effect on results**: water min for region DE moves from 0.500 to
 0.480 ml per 1,000 output tokens. This is the only change in this

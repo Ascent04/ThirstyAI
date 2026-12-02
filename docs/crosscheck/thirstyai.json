@@ -425,9 +425,10 @@
       "tokensOut": 300,
       "classification": {
         "modelClass": "mid",
-        "confidence": 2,
+        "confidence": 3,
         "fullstack": false,
-        "family": "llama"
+        "family": "llama",
+        "sourceFactId": "params-llama-3-1-70b"
       },
       "recognized": true,
       "energyWh": {
@@ -471,6 +472,7 @@
         "overhead-factor-max",
         "overhead-factor-mid",
         "overhead-factor-min",
+        "params-llama-3-1-70b",
         "pue-range-half-width",
         "us-dc-pue-2024",
         "us-dc-pue-ai-2024",
@@ -495,9 +497,10 @@
       "tokensOut": 1500,
       "classification": {
         "modelClass": "mid",
-        "confidence": 2,
+        "confidence": 3,
         "fullstack": false,
-        "family": "llama"
+        "family": "llama",
+        "sourceFactId": "params-llama-3-1-70b"
       },
       "recognized": true,
       "energyWh": {
@@ -541,6 +544,7 @@
         "overhead-factor-max",
         "overhead-factor-mid",
         "overhead-factor-min",
+        "params-llama-3-1-70b",
         "pue-range-half-width",
         "us-dc-pue-2024",
         "us-dc-pue-ai-2024",
